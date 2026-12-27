@@ -1,0 +1,91 @@
+# Crypto-paid freelance sources. Copy to sources.yaml (ignored by git).
+# Every source is disabled until you check its terms and robots.txt,
+# and confirm it is available to you.
+#
+# method: api | feed | html   (prefer api, then feed; html is last resort)
+# slot:   order in the daily cycle, lower first
+# interval_minutes: minimum time between visits
+# verified: whether the URL and purpose were confirmed by a source at the time of writing
+
+sources:
+  - name: laborx
+    enabled: true
+    verified: true
+    method: html
+    url: https://laborx.com
+    slot: 1
+    interval_minutes: 1440
+    notes: "Freelance projects and Web3 vacancies. Escrow and crypto payments. Check listing payment terms and fees."
+
+  - name: cryptotask
+    enabled: true
+    verified: true
+    method: html
+    url: https://cryptotask.org
+    slot: 2
+    interval_minutes: 1440
+    notes: "Decentralized freelance marketplace on Ethereum smart contracts. Check for a feed or API first."
+
+  - name: github-bounties
+    enabled: true
+    verified: true
+    method: api
+    url: https://api.github.com/search/issues
+    query: "is:issue is:open label:bounty"
+    slot: 3
+    interval_minutes: 720
+    notes: "Open-source bounties. Many pay in crypto, but not all. Token from secrets dir, respect rate-limit headers."
+
+  - name: superteam-earn
+    enabled: true
+    verified: true
+    method: html
+    url: VERIFY_URL_BEFORE_ENABLING
+    slot: 4
+    interval_minutes: 1440
+    notes: "Crypto bounties and grants. Confirm the URL, terms, and whether a feed exists."
+
+  - name: web3-career
+    enabled: false
+    verified: false
+    method: html
+    url: VERIFY_URL_BEFORE_ENABLING
+    slot: 5
+    interval_minutes: 1440
+    notes: "Web3 and crypto company listings, freelance and contract. Filter out salaried roles."
+
+  - name: crypto-jobs
+    enabled: false
+    verified: false
+    method: html
+    url: VERIFY_URL_BEFORE_ENABLING
+    slot: 6
+    interval_minutes: 1440
+    notes: "Crypto job board. Confirm current status and terms before enabling."
+
+  - name: golance
+    enabled: false
+    verified: false
+    method: html
+    url: https://golance.com
+    slot: 7
+    interval_minutes: 1440
+    notes: "Not verified by any source yet. Check what it offers, whether it's active, and its terms."
+
+  - name: cryptwerk
+    enabled: false
+    verified: false
+    method: html
+    url: https://cryptwerk.com
+    slot: 8
+    interval_minutes: 10080
+    notes: "Not verified by any source yet. Check whether it lists freelance work with crypto payment. Checked weekly."
+
+  - name: geyser
+    enabled: false
+    verified: true
+    method: html
+    url: https://geyser.fund
+    slot: 9
+    interval_minutes: 1440
+    notes: "Bounties and crowdfunding paid in sats. Lower priority; check for a public API first."

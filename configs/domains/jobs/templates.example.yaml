@@ -1,0 +1,8 @@
+# Draft messages for the digest. The bot fills in {title}, {source}, {link}, {pay}.
+# Edit the wording to match your voice before sending anything.
+
+default: |
+  Hi, I'm interested in "{title}" ({source}). I work on infrastructure automation in Go and run my own Lightning node. Could you share the scope and how payment works? My rate is [X] sats per [hour/task]. {link}
+
+bounty-paid-in-sats: |
+  Hi, I'd like to work on "{title}". I have experience with [relevant skill]. Estimated time: [X] days. I'll share a short plan before starting. {link}

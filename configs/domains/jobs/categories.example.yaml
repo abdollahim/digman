@@ -1,0 +1,55 @@
+# Crypto-paid freelance categories. Copy to categories.yaml (ignored by git).
+# Weights 1-10. Keywords match title and description, case-insensitive.
+
+min_score: 5
+
+# An item must show a crypto payment signal to enter the digest.
+require_crypto_payment: true
+crypto_payment_keywords: [sats, btc, bitcoin, lightning, usdt, usdc, eth, crypto payment, paid in, escrow, smart contract]
+
+categories:
+  - name: infrastructure-devops
+    weight: 8
+    keywords: [devops, linux, sysadmin, ansible, terraform, monitoring, automation, networking, server setup]
+
+  - name: go-backend
+    weight: 8
+    keywords: [golang, go developer, go engineer, go backend, go cli]
+
+  - name: node-operations
+    weight: 9
+    keywords: [lightning node, bitcoin node, lnd, core lightning, cln, ldk, channel management, node setup, node operator]
+
+  - name: wallet-and-psbt
+    weight: 8
+    keywords: [psbt, descriptor, multisig, bitcoin core, bdk, wallet integration]
+
+  - name: security-review
+    weight: 7
+    keywords: [security review, audit, pentest, fuzzing, hardening]
+
+  - name: technical-writing
+    weight: 5
+    keywords: [technical writing, documentation, tutorial, guide, docs]
+
+  - name: bounty-open-source
+    weight: 7
+    keywords: [bounty, grant, open source, issue, good first issue]
+
+  - name: nostr-tooling
+    weight: 5
+    keywords: [nostr, nip, relay]
+
+exclude_keywords:
+  - unpaid
+  - test task unpaid
+  - equity only
+  - commission only
+  - mlm
+  - referral
+  - airdrop
+  - trading signals
+  - investment
+  - moderator
+  - sales commission
+  - salary

@@ -1,0 +1,10 @@
+configs/config.yaml
+configs/domains/*/sources.yaml
+configs/domains/*/categories.yaml
+configs/domains/*/templates.yaml
+configs/domains/*/sources.pending.yaml
+data/
+logs/
+*.db
+*.secret
+secrets/

@@ -1,0 +1,29 @@
+# Copy to config.yaml (ignored by git) and edit.
+
+app:
+  name: digman
+  timezone: Asia/Tehran
+  data_dir: /var/lib/digman
+  log_dir: /var/log/digman
+  secrets_dir: /etc/digman          # readable only by the digman service user
+
+schedule:
+  # Visit times for the daily run. Sources are visited one per slot.
+  run_times: ["08:00", "13:00", "18:00", "22:00"]
+  digest_after_run: true
+
+politeness:
+  min_host_delay_seconds: 60
+  robots_cache_hours: 24
+  max_backoff_hours: 6
+  disable_after_failures: 5
+  user_agent: "digman/0.1 (+mailto:YOUR_EMAIL)"
+
+notify:
+  channel: bale
+  bot_token_file: /etc/digman/bale_token   # plain text, mode 600
+  chat_id: "YOUR_CHAT_ID"
+  max_items_per_digest: 10
+
+domains:
+  enabled: [jobs]                   # add more domains here later
