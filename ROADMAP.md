@@ -4,7 +4,7 @@ Pace: unhurried. Each phase should be finished and used before the next starts.
 
 ## Phase 0: Setup (days 1–2)
 - [ ] Create GitHub repo `digman` (choose license, match netvault)
-- [ ] Set Go module path to `github.com/YOUR_USER/digman`
+- [ ] Set Go module path to `digman`
 - [ ] Commit this skeleton
 - [ ] Create Bale bot `digmanbot`, store token in a service-user-only file
 - [ ] Reserve domain `digman.ir` (confirm registration eligibility first)
